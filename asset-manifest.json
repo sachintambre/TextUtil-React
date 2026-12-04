@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/TextUtil-React/static/css/main.d4c67948.css",
+    "main.js": "/TextUtil-React/static/js/main.f2dffc17.js",
+    "static/js/453.dda0594b.chunk.js": "/TextUtil-React/static/js/453.dda0594b.chunk.js",
+    "index.html": "/TextUtil-React/index.html",
+    "main.d4c67948.css.map": "/TextUtil-React/static/css/main.d4c67948.css.map",
+    "main.f2dffc17.js.map": "/TextUtil-React/static/js/main.f2dffc17.js.map",
+    "453.dda0594b.chunk.js.map": "/TextUtil-React/static/js/453.dda0594b.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d4c67948.css",
+    "static/js/main.f2dffc17.js"
+  ]
+}
