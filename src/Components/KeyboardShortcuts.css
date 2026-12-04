@@ -1,0 +1,121 @@
+
+.keyboard-shortcuts {
+  position: relative;
+  margin: 20px 0;
+}
+
+.shortcuts-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 11px 17px;
+  border: 1px solid #6366f1;
+  border-radius: 10px;
+  background: transparent;
+  color: #6366f1;
+  font-size: 13px;
+  font-weight: 650;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.shortcuts-toggle:hover {
+  background: #6366f1;
+  color: #ffffff;
+}
+
+.shortcuts-panel {
+  margin-top: 14px;
+  padding: 20px;
+  border-radius: 14px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.dark-theme .shortcuts-panel {
+  background: #142943;
+  border-color: #263e5c;
+  color: #f1f5f9;
+}
+
+.shortcuts-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.shortcuts-header h5 {
+  font-size: 16px;
+  font-weight: 750;
+  margin: 0;
+}
+
+.shortcuts-header button {
+  border: none;
+  background: transparent;
+  color: inherit;
+  font-size: 17px;
+  cursor: pointer;
+}
+
+.shortcuts-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 13px;
+}
+
+.dark-theme .shortcut-row {
+  border-color: #263e5c;
+}
+
+.shortcut-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 13px;
+}
+
+.shortcut-keys {
+  display: flex;
+  gap: 6px;
+}
+
+.shortcut-keys kbd {
+  min-width: 30px;
+  padding: 5px 8px;
+  text-align: center;
+  border-radius: 6px;
+  background: #eef2ff;
+  color: #4f46e5;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.dark-theme .shortcut-keys kbd {
+  background: #263e5c;
+  color: #c7d2fe;
+}
+
+.shortcuts-note {
+  margin: 15px 0 0;
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+@media (max-width: 480px) {
+  .shortcuts-panel {
+    padding: 15px;
+  }
+
+  .shortcut-row {
+    font-size: 12px;
+  }
+}

@@ -1,0 +1,150 @@
+
+.alert-wrapper {
+  position: fixed;
+  top: 85px;
+  right: 24px;
+  z-index: 2000;
+  width: min(400px, calc(100% - 32px));
+  pointer-events: none;
+}
+
+.custom-alert {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 17px 18px;
+  border-radius: 14px;
+  border: 1px solid transparent;
+  box-shadow: 0 12px 35px rgba(15, 23, 42, 0.14);
+  pointer-events: auto;
+  animation: alertSlideIn 0.3s ease both;
+}
+
+.alert-light .custom-alert {
+  background: #ffffff;
+}
+
+.alert-dark .custom-alert {
+  background: #142943;
+  color: #f1f5f9;
+  border-color: #263e5c;
+}
+
+.alert-icon {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  font-size: 21px;
+}
+
+.alert-success .alert-icon {
+  color: #059669;
+  background: #d1fae5;
+}
+
+.alert-warning .alert-icon {
+  color: #d97706;
+  background: #fef3c7;
+}
+
+.alert-danger .alert-icon {
+  color: #dc2626;
+  background: #fee2e2;
+}
+
+.alert-info .alert-icon {
+  color: #2563eb;
+  background: #dbeafe;
+}
+
+.alert-content {
+  display: flex;
+  flex: 1;
+  min-width: 0;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.alert-content strong {
+  font-size: 14px;
+  font-weight: 750;
+}
+
+.alert-content span {
+  font-size: 13px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+  color: #64748b;
+}
+
+.alert-dark .alert-content span {
+  color: #cbd5e1;
+}
+
+.alert-close {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: #94a3b8;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.alert-close:hover {
+  background: rgba(148, 163, 184, 0.15);
+  color: #ef4444;
+}
+
+.alert-close:focus-visible {
+  outline: 2px solid #6366f1;
+  outline-offset: 2px;
+}
+
+@keyframes alertSlideIn {
+  from {
+    opacity: 0;
+    transform: translateX(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@media (max-width: 480px) {
+  .alert-wrapper {
+    top: 75px;
+    right: 12px;
+    width: calc(100% - 24px);
+  }
+
+  .custom-alert {
+    padding: 13px;
+    gap: 10px;
+  }
+
+  .alert-icon {
+    width: 36px;
+    height: 36px;
+    font-size: 18px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .custom-alert {
+    animation: none;
+  }
+}

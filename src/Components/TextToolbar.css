@@ -1,0 +1,62 @@
+
+.text-toolbar-section {
+  margin: 30px 0;
+}
+
+.text-toolbar-section h4 {
+  font-size: 18px;
+  font-weight: 750;
+  margin-bottom: 18px;
+}
+
+.text-toolbar-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.text-toolbar-grid button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  min-height: 48px;
+  padding: 12px;
+  border: 1px solid #6366f1;
+  border-radius: 10px;
+  background: transparent;
+  color: #6366f1;
+  font-size: 12px;
+  font-weight: 650;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.text-toolbar-grid button:hover {
+  background: #6366f1;
+  color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 14px rgba(99, 102, 241, 0.2);
+}
+
+.text-toolbar-grid button:focus-visible {
+  outline: 3px solid rgba(99, 102, 241, 0.4);
+  outline-offset: 3px;
+}
+
+@media (max-width: 768px) {
+  .text-toolbar-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .text-toolbar-grid {
+    grid-template-columns: 1fr;
+    gap: 9px;
+  }
+
+  .text-toolbar-grid button {
+    min-height: 45px;
+  }
+}
